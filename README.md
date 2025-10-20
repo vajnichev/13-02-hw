@@ -8,9 +8,9 @@
 
 ### Ответ:
 1. Добавьте пользователя cryptouser.
-
+![png](https://github.com/vajnichev/13-02-hw/blob/main/img/13.2.1.png)
 2. Зашифруйте домашний каталог пользователя с помощью eCryptfs.
-
+![png](https://github.com/vajnichev/13-02-hw/blob/main/img/13.2.2.png)
 
 *В качестве ответа  пришлите снимки экрана домашнего каталога пользователя с исходными и зашифрованными данными.*  
 
@@ -25,8 +25,14 @@
 ### Ответ:
 
 1. Установите поддержку **LUKS**.
-
+![png](https://github.com/vajnichev/13-02-hw/blob/main/img/13.2.3.png)
 2. Создайте небольшой раздел, например, 100 Мб.
-
+![png](https://github.com/vajnichev/13-02-hw/blob/main/img/13.2.4.png)
+![png](https://github.com/vajnichev/13-02-hw/blob/main/img/13.2.5.png)
 3. Зашифруйте созданный раздел с помощью LUKS.
+![png](https://github.com/vajnichev/13-02-hw/blob/main/img/13.2.6.png)
+![png](https://github.com/vajnichev/13-02-hw/blob/main/img/13.2.7.png)
+![png](https://github.com/vajnichev/13-02-hw/blob/main/img/13.2.8.png)
+![png](https://github.com/vajnichev/13-02-hw/blob/main/img/13.2.9.png)
+![png](https://github.com/vajnichev/13-02-hw/blob/main/img/13.2.10.png)
 
